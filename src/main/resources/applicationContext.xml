@@ -15,5 +15,11 @@
 <!--        <property name="name" value="airtel"/>-->
 <!--        <property name="number" value="7498501841"/>-->
     </bean>
+    <bean id="engine" class="com.spring.simspring.beans.Engine">
+        <constructor-arg name="engineName" value="V8"/>
+        <constructor-arg name="fuelType" value="Petrol"/>
+        <constructor-arg name="hp" value="300hp"/>
+    </bean>
+
 
 </beans>

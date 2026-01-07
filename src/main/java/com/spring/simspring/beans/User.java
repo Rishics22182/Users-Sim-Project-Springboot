@@ -5,6 +5,10 @@ public class User {
     private String address;
     private Sim sim;
 
+    public User(){
+
+    }
+
     public User(String name, String address) {
         this.name = name;
         this.address = address;
