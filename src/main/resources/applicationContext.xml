@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+    <bean id="jio" class="com.spring.simspring.beans.Sim">
+            <constructor-arg name="name" value="Jio"/>
+            <constructor-arg name="number" value="7498501842"/>
+<!--        <property name="name" value="jio"/>-->
+<!--        <property name="number" value="7498501842"/>-->
+    </bean>
+    <bean id="airtel" class="com.spring.simspring.beans.Sim">
+        <constructor-arg name="name" value="Airtel"/>
+        <constructor-arg name="number" value="7498501841"/>
+<!--        <property name="name" value="airtel"/>-->
+<!--        <property name="number" value="7498501841"/>-->
+    </bean>
+
+</beans>
