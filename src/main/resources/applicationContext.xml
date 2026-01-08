@@ -20,6 +20,4 @@
         <constructor-arg name="fuelType" value="Petrol"/>
         <constructor-arg name="hp" value="300hp"/>
     </bean>
-
-
 </beans>

@@ -1,4 +1,6 @@
-package com.spring.simspring.beans;
+package model;
+
+import com.spring.simspring.beans.Engine;
 
 public class Car {
     private String name;

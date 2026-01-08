@@ -1,7 +1,7 @@
 package com.spring.simspring.config;
 
-import com.spring.simspring.beans.Car;
-import com.spring.simspring.beans.User;
+import model.Car;
+import model.User;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 

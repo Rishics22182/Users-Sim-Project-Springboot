@@ -1,4 +1,6 @@
-package com.spring.simspring.beans;
+package model;
+
+import com.spring.simspring.beans.Sim;
 
 public class User {
     private String name;
